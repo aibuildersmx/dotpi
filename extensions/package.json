@@ -1,0 +1,9 @@
+{
+  "name": "dotpi-extensions",
+  "private": true,
+  "dependencies": {
+    "@mariozechner/pi-ai": "*",
+    "@mariozechner/pi-tui": "*",
+    "@sinclair/typebox": "*"
+  }
+}
